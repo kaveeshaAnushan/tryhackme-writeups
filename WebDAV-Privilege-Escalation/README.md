@@ -164,9 +164,6 @@ nano php-reverse-shell.php
 
 Configured the reverse shell with the attacker's IP address and listening port.
 
-**Attacker IP:**
-
-```
 
 **Listening Port:**
 
