@@ -450,8 +450,3 @@ This machine improved my practical understanding of Linux enumeration, file anal
 
 ---
 
-## Disclaimer
-
-This write-up is intended for educational purposes and documents my experience completing an authorized TryHackMe lab. All activities were performed within the TryHackMe environment.
-
-The flags and sensitive credentials have been redacted from this public documentation.
