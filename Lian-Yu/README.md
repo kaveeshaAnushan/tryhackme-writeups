@@ -446,7 +446,6 @@ The final privilege escalation stage demonstrated how incorrectly configured sud
 
 This machine improved my practical understanding of Linux enumeration, file analysis, credential discovery, and privilege escalation techniques.
 
-**Status: Machine Completed – User and Root Flags Captured.**
 
 ---
 
